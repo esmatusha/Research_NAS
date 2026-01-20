@@ -1,0 +1,81 @@
+architecture_id,accuracy,latency_ms,energy_joules,model_size_mb,combined_score,explanation
+6479b03d,0.8808,18.0,0.458,14.51,0.9434087612703718,"Architecture 6479b03d:
+  - Accuracy: 0.8808 (high)
+  - Latency: 18.00 ms (low)
+  - Energy: 0.4580 J (efficient)
+  - Model Size: 14.51 MB (compact)
+  - Overall: Balanced trade-off between performance and efficiency.
+  - Layers: 15, Params: 3.8 million
+"
+62799080,0.8504,64.7,0.216,2.98,0.9406900889018,"Architecture 62799080:
+  - Accuracy: 0.8504 (high)
+  - Latency: 64.70 ms (low)
+  - Energy: 0.2160 J (efficient)
+  - Model Size: 2.98 MB (compact)
+  - Overall: Balanced trade-off between performance and efficiency.
+  - Layers: 16, Params: 0.78 million
+"
+3ccb5535,0.9177,215.3,5.422,20.44,0.930015039211336,"Architecture 3ccb5535:
+  - Accuracy: 0.9177 (high)
+  - Latency: 215.30 ms (low)
+  - Energy: 5.4220 J (efficient)
+  - Model Size: 20.44 MB (compact)
+  - Overall: Balanced trade-off between performance and efficiency.
+  - Layers: 25, Params: 5.36 million
+"
+8ccc9bf4,0.8421,176.6,0.856,1.87,0.9295185431243356,"Architecture 8ccc9bf4:
+  - Accuracy: 0.8421 (high)
+  - Latency: 176.60 ms (low)
+  - Energy: 0.8560 J (efficient)
+  - Model Size: 1.87 MB (compact)
+  - Overall: Balanced trade-off between performance and efficiency.
+  - Layers: 11, Params: 0.49 million
+"
+dc2ad5b2,0.8649,57.6,1.395,12.23,0.9291237469244322,"Architecture dc2ad5b2:
+  - Accuracy: 0.8649 (high)
+  - Latency: 57.60 ms (low)
+  - Energy: 1.3950 J (efficient)
+  - Model Size: 12.23 MB (compact)
+  - Overall: Balanced trade-off between performance and efficiency.
+  - Layers: 16, Params: 3.2 million
+"
+2a6eb732,0.8601,32.9,0.965,11.81,0.9290813164261733,"Architecture 2a6eb732:
+  - Accuracy: 0.8601 (high)
+  - Latency: 32.90 ms (low)
+  - Energy: 0.9650 J (efficient)
+  - Model Size: 11.81 MB (compact)
+  - Overall: Balanced trade-off between performance and efficiency.
+  - Layers: 35, Params: 3.1 million
+"
+f18c28bc,0.8612,178.4,0.518,11.23,0.9288522877907573,"Architecture f18c28bc:
+  - Accuracy: 0.8612 (high)
+  - Latency: 178.40 ms (low)
+  - Energy: 0.5180 J (efficient)
+  - Model Size: 11.23 MB (compact)
+  - Overall: Balanced trade-off between performance and efficiency.
+  - Layers: 14, Params: 2.94 million
+"
+7eebf77b,0.8824,167.0,0.958,19.75,0.9278233987815458,"Architecture 7eebf77b:
+  - Accuracy: 0.8824 (high)
+  - Latency: 167.00 ms (low)
+  - Energy: 0.9580 J (efficient)
+  - Model Size: 19.75 MB (compact)
+  - Overall: Balanced trade-off between performance and efficiency.
+  - Layers: 37, Params: 5.18 million
+"
+7dcefb91,0.86,32.7,1.074,12.44,0.9272822980424397,"Architecture 7dcefb91:
+  - Accuracy: 0.8600 (high)
+  - Latency: 32.70 ms (low)
+  - Energy: 1.0740 J (efficient)
+  - Model Size: 12.44 MB (compact)
+  - Overall: Balanced trade-off between performance and efficiency.
+  - Layers: 26, Params: 3.26 million
+"
+2606fb50,0.856,164.9,1.754,7.26,0.9262208289764708,"Architecture 2606fb50:
+  - Accuracy: 0.8560 (high)
+  - Latency: 164.90 ms (low)
+  - Energy: 1.7540 J (efficient)
+  - Model Size: 7.26 MB (compact)
+  - Overall: Balanced trade-off between performance and efficiency.
+  - Layers: 12, Params: 1.9 million
+"
